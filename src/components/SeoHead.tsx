@@ -45,11 +45,18 @@ export function SeoHead() {
   const { locale, t } = useLanguage();
 
   useEffect(() => {
+    const normalizedPath =
+      pathname === "/alternative01" || pathname === "/alternative01/"
+        ? "/"
+        : pathname.startsWith("/alternative01/")
+          ? pathname.slice("/alternative01".length).replace(/\/$/, "") || "/"
+          : pathname;
+
     const meta =
-      pathname === "/how-we-work"
+      normalizedPath === "/how-we-work"
         ? howWeWorkDocumentMeta(locale)
         : (() => {
-            const keyMeta = META_KEY_BY_PATH[pathname];
+            const keyMeta = META_KEY_BY_PATH[normalizedPath];
             if (!keyMeta) {
               return {
                 title: t("brand"),

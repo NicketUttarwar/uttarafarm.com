@@ -22,6 +22,12 @@ ROUTES=(
   "impact"
   "contact"
   "how-we-work"
+  "alternative01"
+  "alternative01/timeline"
+  "alternative01/story"
+  "alternative01/impact"
+  "alternative01/contact"
+  "alternative01/how-we-work"
 )
 
 for route in "${ROUTES[@]}"; do
