@@ -42,6 +42,29 @@
     "p1": "Agriculture is the backbone of our region. Uttara Farm exists to help farmers build economic stability from the land they already know—without having to leave it behind.",
     "p2": "By starting with high-yield crops like turmeric and ginger and surrounding farmers with training, testing, and market connections, we aim to turn local farming into a more resilient livelihood."
   },
+  "videos": {
+    "eyebrow": "Watch & listen",
+    "title": "Hear the story from Vijay",
+    "intro": "Conversations about why Uttara Farm exists, where it began, and the journey that led back to the fields of Vidarbha.",
+    "play": "Play video",
+    "featured": {
+      "badge": "Featured interview",
+      "title": "The Uttara Farm concept",
+      "body": "Vijay Uttarwar explains the idea behind Uttara Farm: helping farming families in Vidarbha build lasting prosperity through turmeric and ginger, expert guidance, and fair access to markets."
+    },
+    "roots": {
+      "title": "Back to the roots in Bhamb",
+      "body": "Two interviews filmed on Vijay’s farm in Bhamb, the village where he grew up.",
+      "part1": "Back to the roots",
+      "part2": "Back to the roots again"
+    },
+    "podcast": {
+      "title": "The Naturell story podcast",
+      "body": "A podcast episode about Vijay’s journey, recreated with AI voices by his son, Nicket Uttarwar. Choose the short or the full-length version.",
+      "short": "Short version",
+      "long": "Full-length version"
+    }
+  },
   "ginger": {
     "title": "Why turmeric and ginger",
     "lead": "Turmeric and ginger can both deliver strong returns and regular market demand, but they are management-intensive crops that need disciplined execution.",
@@ -103,25 +126,25 @@
     "sections": {
       "roots": {
         "title": "Roots in the land",
-        "p1": "Eight generations back, the family’s story begins in Uttur, a small village near Hyderabad in Andhra Pradesh. Ancestors migrated into Maharashtra. In Andhra, people were addressed by village name with respect — Uttur Garu. In Maharashtra that became the surname Uttarwar.",
-        "p2": "Vijay grew up on the family farm in Bhamb. Childhood meant school, farm animals, hide-and-seek, and festivals like Ganesh when the whole village came together. Celebration was never only about the festival — it was about belonging.",
-        "p3": "With no local doctor or grocery store, his mother’s home became the village pharmacy for first aid. That give-and-take built a culture of oneness: not just family, but the whole village as an extended family."
+        "p1": "Eight generations back, the family’s story begins in Uttur, a small village in India, from where Vijay's ancestors migrated into Maharashtra. Back then, people were addressed respectfully by their village name — Uttur Waru — which, in Maharashtra, became the surname Uttarwar.",
+        "p2": "Vijay grew up on the family farm in Bhamb. Childhood meant school, farm animals, hide-and-seek, and festivals when the whole village came together. Celebration was never just about the festival itself — it was about belonging.",
+        "p3": "With no local doctor or grocery store, his mother’s home became the village pharmacy for basic first aid. That spirit of give-and-take built a culture of oneness: not just immediate family, but the entire village as an extended family."
       },
       "education": {
         "title": "Choosing agriculture — and discovering computers",
-        "p1": "His father believed deeply in education. With no school beyond the early grades in the village, Vijay was sent to Nagpur for English-medium schooling — a seventh-grader living in a lodge with a cousin, against his grandfather’s strong opposition. The memories were hard, but lasting.",
-        "p2": "Even as a student he helped his father with farm supervision. Offered both engineering and agriculture, his father let him decide. Heart chose agriculture: BSc from Akola, then MSc in agronomy from Nagpur — university topper and gold medalist.",
-        "p3": "In 1983–84, a single computer behind glass in an air-conditioned room at the agriculture university fascinated him. He learned Fortran on punch cards and used programming for statistical analysis instead of manual calculation — a curiosity that opened the door to computer science in the United States."
+        "p1": "His father believed deeply in education. With no school beyond the early grades in the village, Vijay was sent to Nagpur for English-medium schooling — a seventh-grader living in a lodge with a cousin, despite his grandfather’s strong opposition. Those early days were difficult, leaving hard but lasting memories.",
+        "p2": "Even as a student, he helped his father supervise the farm. When offered admission into both engineering and agriculture, his father let him choose. His heart chose agriculture: he earned a BSc from Akola, followed by an MSc in agronomy from Nagpur, graduating as the university topper and gold medalist.",
+        "p3": "In 1983–84, a single computer kept behind glass in an air-conditioned room at the agriculture university fascinated him. He learned Fortran on punch cards and used programming for statistical analysis instead of doing manual calculations — a curiosity that eventually opened the door to studying computer science in the United States."
       },
       "america": {
         "title": "America, marriage, and a decade away",
-        "p1": "US universities admitted him with prerequisites; he finished coursework in two years while taking many extra courses. Life then brought Smita into the story: engaged on 14 January and married four days later — about four thousand guests, made possible by the goodwill of her father’s medical and philanthropic standing.",
-        "p2": "From 1989 to 1999 they built a life in the United States — education, work, and family. Home was never entirely behind them. When they returned to India, adjusting to school and society again was challenging at first, then it settled."
+        "p1": "US universities admitted him with prerequisite requirements, and he completed his coursework in two years while taking many extra classes. Life then brought Smita into the story: they were engaged on January 14 and married four days later in front of about four thousand guests — a celebration made possible by the goodwill of her father’s medical and philanthropic standing.",
+        "p2": "From 1989 to 1999, they built a life in the United States centered around education, work, and family, though home was never entirely behind them. When they eventually returned to India, adjusting back to local schools and society was challenging at first, before things gradually settled."
       },
       "return": {
         "title": "From software back to the farmer",
-        "p1": "Vijay looks at life as a journey with ups and downs. Moving from the software industry, he wanted to do something for the farmer. Stevia offered many times the income of jowar, cotton, or soybean. Naturell began around that idea: understand demand, then grow supply at the scale the market needed.",
-        "p2": "When regulators said stevia could not be sold as a sweetener unless officially listed, the company already had about forty people. Instead of shutting down, they pivoted into something new — Max Protein — with Smita’s kitchen trials, food technologists, and nearly two years of formulating until Choco Delight, a bar still loved today."
+        "p1": "Vijay views life as a journey of ups and downs. Transitioning out of the software industry, he wanted to create meaningful impact for farmers. Stevia offered many times the income of traditional crops like jowar, cotton, or soybean. Naturell began around that core idea: understand market demand first, then grow supply at the scale the market needed.",
+        "p2": "When regulators ruled that stevia could not be sold as a sweetener until it was officially listed, the company already had a team of about forty people. Rather than shutting down, they pivoted into something entirely new — Max Protein. Through Smita’s home kitchen trials, collaboration with food technologists, and nearly two years of formulation, they created Choco Delight, a protein bar still loved today."
       },
       "uttara": {
         "title": "Uttara Farm: making farming viable again",
